@@ -50,5 +50,6 @@ This application can:
 %{_datadir}/applications/*.desktop
 %{_datadir}/icons/hicolor/*/*/*.svg
 %{_datadir}/glib-2.0/schemas/org.gnome.Firmware.gschema.xml
+%{_datadir}/dbus-1/services/org.gnome.Firmware.service
 %{_mandir}/man1/*.1.*
 %{_metainfodir}/*.xml
