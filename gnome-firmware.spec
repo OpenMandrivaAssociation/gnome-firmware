@@ -2,13 +2,14 @@
 %global tarball_version %%(echo %{version} | tr '~' '.')
  
 Name:           gnome-firmware
-Version:        47.0
+Version:        49.0
 Release:        1
 Summary:        Install firmware on devices
 Group:          System/Firmware 
 License:        GPLv2+
 URL:            https://gitlab.gnome.org/hughsie/gnome-firmware
-Source0:        https://people.freedesktop.org/~hughsient/releases/%{name}-%{tarball_version}.tar.xz
+#Source0:        https://people.freedesktop.org/~hughsient/releases/%{name}-%{tarball_version}.tar.xz
+Source0:        https://gitlab.gnome.org/World/gnome-firmware/-/archive/%{version}/gnome-firmware-%{version}.tar.bz2
 
 BuildRequires:  gettext
 BuildRequires:  desktop-file-utils
@@ -33,7 +34,7 @@ This application can:
 - Display all releases for a fwupd device
  
 %prep
-%autosetup -p1 -n %{name}-%{tarball_version}
+%autosetup -p1 -n %{name}-%{version}
  
 %build
 %meson -Dman=true
