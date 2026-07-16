@@ -3,7 +3,7 @@
  
 Name:           gnome-firmware
 Version:        49.0
-Release:        2
+Release:        3
 Summary:        Install firmware on devices
 Group:          System/Firmware 
 License:        GPLv2+
